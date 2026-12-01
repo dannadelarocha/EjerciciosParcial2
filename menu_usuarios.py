@@ -1,6 +1,6 @@
 name = ""
 lastName = ""
-age = 0
+age = ""
 birthday = ""
 email = ""
 password = ""
@@ -16,28 +16,24 @@ while True:
     print ("4. Modificar información del usuario")
     print("5. Salir")
      print("---------------------------------")
-
     opcion = int(input("Selecciona una opción: "))
 
     match opcion:#Aquí inicia el match, que es una validación de caso
     
         case 1:
-            name = input("Ingresa tu nombre: ")
-            lastName = input("Ingresa tu apellido: ")
-            age = int(input("Ingresa tu edad: "))
-            birthday = input("Ingresa tu fecha de nacimiento: ")
-            email = input("Ingresa tu correo electrónico: ")
-            password = input("Ingresa tu contraseña: ")
-            confirmPass = input("Confirma tu contraseña: ")
+            name.append (input("Ingresa tu nombre: "))
+            lastName.append (input ("Ingresa tu apellido: "))
+            age.append (int(input("Ingresa tu edad: ")))
+            birthday.append (input("Ingresa tu fecha de nacimiento: "))
+            email.append (input("Ingresa tu correo electrónico: "))
+            password.append (input("Ingresa tu contraseña: "))
+            confirmPass.append (input("Confirma tu contraseña: "))
         case 2:
             print("Nombre:", name, "Edad:", age, "Fecha de nacimiento:", birthday, "Correo electrónico:", email, "Contraseña:", password)
+
         case 3:
-            name = ""
-            lastName = ""
-            age = 0
-            birthday = ""
-            email = ""
-            password = ""
+        index = int (input("ingresa el indice del usuario a borrador (empezado desde 0):"))
+
         case 4:
             name = input("Ingresa tu nombre: ")
             lastName = input("Ingresa tu apellido: ")
